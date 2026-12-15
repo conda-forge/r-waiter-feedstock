@@ -3,7 +3,7 @@
 
 package:
   name: r-waiter
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7b114c8c2a4050584f0c50951376d3b1f14498b6c3792b0d0295771c02d240d4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
